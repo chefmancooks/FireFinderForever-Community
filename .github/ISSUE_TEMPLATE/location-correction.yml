@@ -1,0 +1,22 @@
+name: Location correction
+description: Report a pin that is wrong or out of date
+title: "[Location correction] "
+labels: ["location correction"]
+body:
+  - type: markdown
+    attributes:
+      value: "This issue is public. Remove personal details from text and screenshots."
+  - type: textarea
+    id: location
+    attributes:
+      label: Pin name, zone and coordinates
+      description: "Describe where FireFinder displays the pin."
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: What did you find?
+      description: "Describe what is wrong and how you checked. Include corrected coordinates if known."
+    validations:
+      required: true
